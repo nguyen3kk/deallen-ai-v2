@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>DealLen — Bản xem trước giao diện</title><link rel="stylesheet" href="src/app/globals.css"/>
+  </head>
+  <body>
+    <!-- Header and navigation -->
+    <header class="site-header">
+      <div class="container header-content">
+        <a class="wordmark" href="#">deal<span>len</span><sup>®</sup><i class="wordmark-dot"></i></a>
+        <nav class="nav-links">
+          <a href="#san-pham">Deal đang lên</a><a href="#how">Cách DealLen hoạt động</a><a href="#about">Về tụi mình</a>
+        </nav>
+        <div class="header-actions">
+          <button class="header-heart">♡</button><button class="header-cta" onclick="document.getElementById('san-pham').scrollIntoView()">Soi deal ngay →</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- Hero: headline, search, and main illustration -->
+      <section class="hero" id="trang-chu">
+        <div class="container hero-layout">
+          <!-- Headline and product search -->
+          <div class="hero-copy">
+            
+            <h1>
+              Mua đồ<br/><span>đừng <em>hớ!</em></span><br/>Deal xịn<br/><span class="serif-text">thì <em>lên.</em></span>
+            </h1>
+            <p>
+              Một món đồ, nhiều nơi bán, muôn kiểu giá. Để <strong>DealLen</strong> soi giúp bạn, so sánh nhanh hơn, chọn mua tỉnh hơn.
+            </p>
+            <form class="hero-search" onsubmit="event.preventDefault();document.getElementById('san-pham').scrollIntoView()">
+              <span>⌕</span><input placeholder="Bạn đang muốn săn món gì?"/><button type="submit">→</button>
+            </form>
+          </div>
+          <!-- Main product illustration and price stickers -->
+          <div class="hero-scene">
+            <div class="scene-cross">
+              ✳
+            </div>
+            <div class="scene-number">
+              No. 01
+            </div>
+            <div class="scene-ring">
+            </div>
+            <div class="scene-product">
+              <svg viewBox="0 0 360 290" style="width:100%;height:100%"><defs><linearGradient id="hh" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4b454e"/><stop offset="1" stop-color="#18181d"/></linearGradient><filter id="ss"><feDropShadow dx="0" dy="13" stdDeviation="12" flood-opacity=".2"/></filter></defs><ellipse cx="180" cy="257" rx="102" ry="15" fill="#87516b" opacity=".15"/><g filter="url(#ss)"><path d="M102 177V123C102 66 132 37 180 37C229 37 258 66 258 123V176" fill="none" stroke="#2f2b31" stroke-width="33" stroke-linecap="round"/><path d="M106 129C108 66 135 47 180 47C224 47 254 69 257 129" fill="none" stroke="#777178" stroke-width="5" opacity=".5"/><rect x="75" y="137" width="62" height="108" rx="28" fill="url(#hh)"/><rect x="222" y="137" width="62" height="108" rx="28" fill="url(#hh)"/><rect x="89" y="152" width="34" height="79" rx="16" fill="#aaa3a4" opacity=".55"/><rect x="236" y="152" width="34" height="79" rx="16" fill="#aaa3a4" opacity=".55"/></g></svg>
+            </div>
+            <div class="scene-sticker">
+              <span>STOP</span><strong>MUA<br/>HỚ!</strong><span>✷ ✷ ✷</span>
+            </div>
+            <div class="scene-price price-one">
+              <span>SHOPEE</span><strong>1.195K</strong><small>Giá mẫu</small>
+            </div>
+            <div class="scene-price price-two">
+              <span>TIKTOK SHOP</span><strong>1.215K</strong><small>Giá mẫu</small>
+            </div>
+            <div class="scene-caption">
+              <span>CÙNG MÓN ĐỒ</span><span>KHÁC CÁI GIÁ</span><span>BẠN CHỌN ĐÂU?</span>
+            </div>
+            <div class="scene-side-text">
+              smart shopping, bright decisions™
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Key benefits strip -->
+      <div class="benefits-strip">
+        <div class="container benefits-inner">
+          <span><b>01</b> Soi cùng sản phẩm</span><span class="asterisk">✳</span><span><b>02</b> So giá dễ dàng</span><span class="asterisk">✳</span><span><b>03</b> Chọn deal có lý do</span>
+        </div>
+      </div>
+      <!-- Product catalog and price comparison -->
+      <section class="product-section container" id="san-pham">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">
+              / THE DEAL EDIT /
+            </div>
+            <h2>
+              Deal đáng<em>soi</em><span class="h2-star">✷</span>
+            </h2>
+            <p>
+              Mấy món xinh xinh đang được tụi mình đưa vào phòng thử giá.
+            </p>
+          </div>
+          <div class="section-counter">
+            <strong>06</strong><span>SẢN PHẨM<br/>DEMO</span>
+          </div>
+        </div>
+        <div class="filter-toolbar">
+          <div class="category-tabs">
+            <button class="active">Tất cả</button><button>Âm thanh</button><button>Sạc & cáp</button><button>Thiết bị</button><button>Phụ kiện</button>
+          </div>
+          <label class="sort-select">≡ <select><option>Nổi bật</option></select></label>
+        </div>
+        <!-- Product cards: update each card's artwork, details, and sample prices here -->
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-visual peach">
+              <span class="product-flag">SOI GIÁ HOT</span><button class="favorite-btn">♡</button>
+              <div class="art-stage">
+                <svg viewBox="0 0 360 290" style="width:100%;height:100%"><defs><linearGradient id="bu" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#d4c5ce"/></linearGradient></defs><ellipse cx="188" cy="237" rx="103" ry="15" fill="#9c6b80" opacity=".15"/><g transform="rotate(-16 100 110)"><rect x="86" y="63" width="26" height="69" rx="13" fill="url(#bu)"/><rect x="93" y="111" width="12" height="75" rx="6" fill="url(#bu)"/></g><g transform="rotate(16 260 110)"><rect x="246" y="63" width="26" height="69" rx="13" fill="url(#bu)"/><rect x="253" y="111" width="12" height="75" rx="6" fill="url(#bu)"/></g><rect x="107" y="152" width="159" height="86" rx="35" fill="url(#bu)"/><path d="M110 188h152" stroke="#bab1b6" stroke-width="2"/><circle cx="186" cy="209" r="3" fill="#aaa0a5"/></svg>
+              </div>
+              <span class="product-save">CÓ THỂ TIẾT KIỆM · DEMO</span>
+            </div>
+            <div class="product-meta">
+              <span>Âm thanh</span><span>3 nơi bán · Demo</span>
+            </div>
+            <h3 class="product-title">
+              Halo Buds S2
+            </h3>
+            <p class="product-model">
+              Tai nghe Bluetooth / bản S2
+            </p>
+            <div class="product-bottom">
+              <div>
+                <span class="from-label">Chi phí từ</span><strong class="product-price">291.000 ₫</strong>
+              </div>
+              <button class="product-action">Soi giá →</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-visual lemon">
+              <span class="product-flag">GIÁ XINH</span><button class="favorite-btn">♡</button>
+              <div class="art-stage">
+                <svg viewBox="0 0 360 290" style="width:100%;height:100%"><defs><linearGradient id="cc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="white"/><stop offset="1" stop-color="#ccc7bd"/></linearGradient></defs><ellipse cx="180" cy="237" rx="110" ry="15" fill="#a69a71" opacity=".14"/><g transform="rotate(-15 180 150)"><rect x="110" y="85" width="150" height="145" rx="26" fill="url(#cc)"/><rect x="139" y="56" width="17" height="45" rx="5" fill="#bcbdbd"/><rect x="215" y="56" width="17" height="45" rx="5" fill="#bcbdbd"/><rect x="165" y="158" width="39" height="14" rx="7" fill="#35363a"/><text x="184" y="192" font-weight="900" font-size="12" text-anchor="middle" fill="#aaa">20W</text></g></svg>
+              </div>
+              <span class="product-save">CÓ THỂ TIẾT KIỆM · DEMO</span>
+            </div>
+            <div class="product-meta">
+              <span>Sạc & cáp</span><span>3 nơi bán · Demo</span>
+            </div>
+            <h3 class="product-title">
+              Volt Mini 20W
+            </h3>
+            <p class="product-model">
+              Củ sạc USB-C / 20W
+            </p>
+            <div class="product-bottom">
+              <div>
+                <span class="from-label">Chi phí từ</span><strong class="product-price">227.000 ₫</strong>
+              </div>
+              <button class="product-action">Soi giá →</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-visual lavender">
+              <span class="product-flag">NEW DROP</span><button class="favorite-btn">♡</button>
+              <div class="art-stage">
+                <svg viewBox="0 0 360 290" style="width:100%;height:100%"><defs><linearGradient id="mm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1f5"/><stop offset="1" stop-color="#b2849c"/></linearGradient></defs><ellipse cx="180" cy="240" rx="90" ry="16" fill="#885e91" opacity=".16"/><g transform="rotate(-16 180 150)"><path d="M180 57C116 57 103 120 108 173C114 233 143 245 181 245C228 245 252 213 252 164C252 94 224 57 180 57Z" fill="url(#mm)"/><path d="M180 58v80" stroke="#bd97a7" stroke-width="2"/><rect x="174" y="101" width="12" height="31" rx="6" fill="#9e7c8a"/></g></svg>
+              </div>
+              <span class="product-save">CÓ THỂ TIẾT KIỆM · DEMO</span>
+            </div>
+            <div class="product-meta">
+              <span>Thiết bị</span><span>3 nơi bán · Demo</span>
+            </div>
+            <h3 class="product-title">
+              Loop Mouse M1
+            </h3>
+            <p class="product-model">
+              Chuột không dây / màu hồng
+            </p>
+            <div class="product-bottom">
+              <div>
+                <span class="from-label">Chi phí từ</span><strong class="product-price">431.000 ₫</strong>
+              </div>
+              <button class="product-action">Soi giá →</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-visual mint">
+              <span class="product-flag">NHỎ MÀ CHẤT</span><button class="favorite-btn">♡</button>
+              <div class="art-stage">
+                <svg viewBox="0 0 360 290" style="width:100%;height:100%"><ellipse cx="185" cy="245" rx="115" ry="15" fill="#5c9591" opacity=".14"/><path d="M141 108C103 94 78 127 93 176C110 235 214 233 239 183C261 141 218 112 178 135C148 151 164 178 191 182" fill="none" stroke="#f96f9d" stroke-width="20" stroke-linecap="round"/><g transform="rotate(-28 128 93)"><rect x="112" y="58" width="38" height="69" rx="9" fill="#dc5484"/><rect x="118" y="42" width="26" height="26" rx="5" fill="#e1e4e4"/></g><g transform="rotate(35 202 164)"><rect x="186" y="158" width="38" height="56" rx="9" fill="#dc5484"/><rect x="192" y="146" width="26" height="24" rx="4" fill="#e1e4e4"/></g></svg>
+              </div>
+              <span class="product-save">CÓ THỂ TIẾT KIỆM · DEMO</span>
+            </div>
+            <div class="product-meta">
+              <span>Sạc & cáp</span><span>3 nơi bán · Demo</span>
+            </div>
+            <h3 class="product-title">
+              Flex C-C 100W
+            </h3>
+            <p class="product-model">
+              Cáp USB-C / dài 1 mét
+            </p>
+            <div class="product-bottom">
+              <div>
+                <span class="from-label">Chi phí từ</span><strong class="product-price">111.000 ₫</strong>
+              </div>
+              <button class="product-action">Soi giá →</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-visual ice">
+              <span class="product-flag">DEAL CÓ GU</span><button class="favorite-btn">♡</button>
+              <div class="art-stage">
+                <svg viewBox="0 0 360 290" style="width:100%;height:100%"><ellipse cx="185" cy="240" rx="138" ry="16" fill="#5780aa" opacity=".14"/><g transform="rotate(-9 182 156)"><rect x="48" y="87" width="278" height="133" rx="17" fill="#d6bfd2"/><rect x="56" y="93" width="262" height="113" rx="11" fill="#f6edf0"/><rect x="65.0" y="104" width="17" height="18" rx="3" fill="#f3a0bd" stroke="#d8cbd1" stroke-width="1"/><rect x="85.4" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="105.8" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="126.2" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="146.6" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="167.0" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="187.4" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="207.8" y="104" width="17" height="18" rx="3" fill="#f3a0bd" stroke="#d8cbd1" stroke-width="1"/><rect x="228.2" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="248.6" y="104" width="17" height="18" rx="3" fill="#a6bfd0" stroke="#d8cbd1" stroke-width="1"/><rect x="269.0" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="289.4" y="104" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="65.0" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="85.4" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="105.8" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="126.2" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="146.6" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="167.0" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="187.4" y="128" width="17" height="18" rx="3" fill="#f3a0bd" stroke="#d8cbd1" stroke-width="1"/><rect x="207.8" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="228.2" y="128" width="17" height="18" rx="3" fill="#a6bfd0" stroke="#d8cbd1" stroke-width="1"/><rect x="248.6" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="269.0" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="289.4" y="128" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="65.0" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="85.4" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="105.8" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="126.2" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="146.6" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="167.0" y="152" width="17" height="18" rx="3" fill="#f3a0bd" stroke="#d8cbd1" stroke-width="1"/><rect x="187.4" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="207.8" y="152" width="17" height="18" rx="3" fill="#a6bfd0" stroke="#d8cbd1" stroke-width="1"/><rect x="228.2" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="248.6" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="269.0" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="289.4" y="152" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="65.0" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="85.4" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="105.8" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="126.2" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="146.6" y="176" width="17" height="18" rx="3" fill="#f3a0bd" stroke="#d8cbd1" stroke-width="1"/><rect x="167.0" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="187.4" y="176" width="17" height="18" rx="3" fill="#a6bfd0" stroke="#d8cbd1" stroke-width="1"/><rect x="207.8" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="228.2" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="248.6" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="269.0" y="176" width="17" height="18" rx="3" fill="#fff" stroke="#d8cbd1" stroke-width="1"/><rect x="289.4" y="176" width="17" height="18" rx="3" fill="#f3a0bd" stroke="#d8cbd1" stroke-width="1"/></g></svg>
+              </div>
+              <span class="product-save">CÓ THỂ TIẾT KIỆM · DEMO</span>
+            </div>
+            <div class="product-meta">
+              <span>Thiết bị</span><span>3 nơi bán · Demo</span>
+            </div>
+            <h3 class="product-title">
+              Pebble Keys 68
+            </h3>
+            <p class="product-model">
+              Bàn phím cơ / 68 phím
+            </p>
+            <div class="product-bottom">
+              <div>
+                <span class="from-label">Chi phí từ</span><strong class="product-price">839.000 ₫</strong>
+              </div>
+              <button class="product-action">Soi giá →</button>
+            </div>
+          </article>
+          <article class="product-card">
+            <div class="product-visual rose">
+              <span class="product-flag">ĐÁNG NGÓ</span><button class="favorite-btn">♡</button>
+              <div class="art-stage">
+                <svg viewBox="0 0 360 290" style="width:100%;height:100%"><defs><linearGradient id="hh" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4b454e"/><stop offset="1" stop-color="#18181d"/></linearGradient><filter id="ss"><feDropShadow dx="0" dy="13" stdDeviation="12" flood-opacity=".2"/></filter></defs><ellipse cx="180" cy="257" rx="102" ry="15" fill="#87516b" opacity=".15"/><g filter="url(#ss)"><path d="M102 177V123C102 66 132 37 180 37C229 37 258 66 258 123V176" fill="none" stroke="#2f2b31" stroke-width="33" stroke-linecap="round"/><path d="M106 129C108 66 135 47 180 47C224 47 254 69 257 129" fill="none" stroke="#777178" stroke-width="5" opacity=".5"/><rect x="75" y="137" width="62" height="108" rx="28" fill="url(#hh)"/><rect x="222" y="137" width="62" height="108" rx="28" fill="url(#hh)"/><rect x="89" y="152" width="34" height="79" rx="16" fill="#aaa3a4" opacity=".55"/><rect x="236" y="152" width="34" height="79" rx="16" fill="#aaa3a4" opacity=".55"/></g></svg>
+              </div>
+              <span class="product-save">CÓ THỂ TIẾT KIỆM · DEMO</span>
+            </div>
+            <div class="product-meta">
+              <span>Âm thanh</span><span>3 nơi bán · Demo</span>
+            </div>
+            <h3 class="product-title">
+              Auro X Studio
+            </h3>
+            <p class="product-model">
+              Tai nghe chụp tai / chống ồn
+            </p>
+            <div class="product-bottom">
+              <div>
+                <span class="from-label">Chi phí từ</span><strong class="product-price">1.195.000 ₫</strong>
+              </div>
+              <button class="product-action">Soi giá →</button>
+            </div>
+          </article>
+        </div>
+        <div class="demo-legend">
+          * Toàn bộ tên sản phẩm, gian hàng, giá và ưu đãi ở đây là dữ liệu minh họa.
+        </div>
+      </section>
+      <!-- How DealLen works -->
+      <section class="why-section" id="how">
+        <div class="container why-grid">
+          <!-- Introductory explanation -->
+          <div class="why-intro">
+            <div class="why-kicker">
+              / HOW WE DO IT /
+            </div>
+            <h2>
+              Không chỉ<br/>rẻ. Phải <i>đáng.</i>
+            </h2>
+            <p>
+              DealLen được thiết kế để giúp bạn hiểu mình sắp mua gì trước khi bấm “đặt hàng”.
+            </p>
+            <div class="why-sticker">
+              DEAL SMART<br/>NOT HARD <span>↗</span>
+            </div>
+          </div>
+          <!-- Four steps explaining the comparison process -->
+          <div class="why-list">
+            <div class="why-row">
+              <span>01 /</span>
+              <div>
+                <h3>
+                  Tìm đúng món
+                </h3>
+                <p>
+                  Hướng tới tìm kiếm thông minh và đối chiếu phiên bản.
+                </p>
+              </div>
+              <span class="why-symbol">↗</span>
+            </div>
+            <div class="why-row">
+              <span>02 /</span>
+              <div>
+                <h3>
+                  Soi kỹ từng giá
+                </h3>
+                <p>
+                  Giá bán, phí ship và ưu đãi dự kiến.
+                </p>
+              </div>
+              <span class="why-symbol">↗</span>
+            </div>
+            <div class="why-row">
+              <span>03 /</span>
+              <div>
+                <h3>
+                  Nhìn cả người bán
+                </h3>
+                <p>
+                  Các tín hiệu về người bán và đánh giá công khai.
+                </p>
+              </div>
+              <span class="why-symbol">↗</span>
+            </div>
+            <div class="why-row">
+              <span>04 /</span>
+              <div>
+                <h3>
+                  Chốt deal có lý do
+                </h3>
+                <p>
+                  Khuyến nghị rõ ràng, có bằng chứng.
+                </p>
+              </div>
+              <span class="why-symbol">↗</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- About DealLen -->
+      <section class="about-section container" id="about">
+        <div class="about-label">
+          LITTLE NOTE FROM DEALLEN ♡
+        </div>
+        <h2>
+          Mua thông minh<br/>cũng là một kiểu <em>yêu mình.</em>
+        </h2>
+        <p>
+          DealLen bắt đầu từ một câu hỏi rất bình thường: “Ủa, sao cùng món này mà chỗ kia bán rẻ hơn?”
+        </p>
+        <button>Đi soi giá thử nha →</button>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-main">
+        <div>
+          <a class="footer-brand">deallen<span>®</span></a>
+          <p>
+            Deal ngon thì lên. Giá hớ thì thôi.
+          </p>
+        </div>
+        <div class="footer-links">
+          Soi deal &nbsp;&nbsp;&nbsp; Cách hoạt động &nbsp;&nbsp;&nbsp; Về DealLen
+        </div>
+      </div>
+    </footer>
+    <!-- Static preview notice -->
+    <div style="position:fixed;bottom:10px;left:10px;background:#fff;color:#a72360;padding:6px 12px;font:12px Arial;border:1px solid #ffd1e1;z-index:99">
+      BẢN XEM TRƯỚC TĨNH · Giao diện chạy thật nằm trong Next.js
+    </div>
+  </body>
+</html>

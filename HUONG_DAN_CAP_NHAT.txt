@@ -1,0 +1,19 @@
+DealLen - Cap nhat font Montserrat va lam gon giao dien
+
+Cach ap dung vao code cu D:\dealLen\deallen-nextjs:
+1. Sao luu code hien tai neu ban da tu chinh sua.
+2. Giai nen file DealLen_Montserrat_Patch.zip.
+3. Copy cac thu muc src va file next.config.ts da giai nen vao D:\dealLen\deallen-nextjs, chon Replace neu Windows hoi.
+4. Mo VS Code, dung server cu (Ctrl+C). Chay:
+   cd D:\dealLen\deallen-nextjs
+   npm.cmd run dev
+5. Mo http://localhost:3000 va refresh (Ctrl+F5).
+
+Da thay doi:
+- Montserrat cho toan bo website, bao gom logo va cac nut.
+- Xoa ticker/label trang tri, chu tieng Anh vo nghia va mui ten khong the nhan.
+- Cac button con lai co xu ly onClick hay dich den section.
+- Van giu ghi chu 'du lieu demo' de tranh nham voi gia that.
+- Cau hinh turbopack.root de han che warning khi co package-lock o thu muc cha.
+
+Chua ho tro AI that hoac API san thuong mai dien tu.

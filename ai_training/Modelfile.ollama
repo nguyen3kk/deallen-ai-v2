@@ -1,0 +1,16 @@
+# Modelfile cho Ollama để chạy model Qwen2.5 đã fine-tune GGUF của DealLen
+# Cách dùng:
+#   1. Đặt file .gguf vừa export cạnh file này (đổi tên thành deallen-qwen25-7b-q4_k_m.gguf)
+#   2. Chạy: ollama create deallen-agent -f ai_training/Modelfile.ollama
+#   3. Cấu hình .env.local của DealLen:
+#        AI_BASE_URL=http://127.0.0.1:11434/v1
+#        AI_MODEL=deallen-agent
+#        AI_API_KEY=ollama
+
+FROM ./deallen-qwen25-7b-q4_k_m.gguf
+
+PARAMETER temperature 0.2
+PARAMETER top_p 0.9
+PARAMETER num_ctx 8192
+
+SYSTEM """Bạn là DealLen Copilot — Trợ lý AI so sánh giá và mua sắm thông minh (MoMo AI Challenge). Luôn gọi tool trước khi báo giá, so sánh gian hàng, kiểm tra uy tín hoặc tính tổng combo. Không tự bịa giá hoặc voucher."""
